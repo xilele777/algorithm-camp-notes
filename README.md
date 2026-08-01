@@ -12,7 +12,7 @@ algorithm-camp-notes/
 ```
 
 ## 涵盖内容
-本笔记主要包含以下核心模块（持续更新中）：
+本笔记主要包含以下核心模块：
 
 ### 数据结构 (Data Structures)
 - 数组、链表、跳表 (Array, Linked List, Skip List)
@@ -30,6 +30,9 @@ algorithm-camp-notes/
 - 动态规划 (Dynamic Programming)
 - 排序算法 (Sorting)
 - 字符串匹配与高级算法 (String Algorithms, Trie, Disjoint Set)
+- ...
+
+### 技巧
 - ...
 
 ## 如何使用
