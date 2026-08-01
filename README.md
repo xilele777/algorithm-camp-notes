@@ -1,11 +1,10 @@
 # 代码随想录算法训练营精华笔记
 
-
 ## 项目结构
 本仓库的文件结构如下：
 
 ```text
-algorithm-camp-notes/
+AlgorithmCamp-Notes/
 ├── img/                # 笔记中使用的图解、流程图和算法演示图片
 ├── README.md           # 项目说明文档
 └── *.md                # 具体的算法知识点笔记和代码题解
